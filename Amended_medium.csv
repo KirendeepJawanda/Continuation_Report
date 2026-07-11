@@ -1,0 +1,47 @@
+Component,Reaction ID,lb,ub
+Glycine,MAR09067,-0.01875,1000
+L-Alanine,MAR09259,-0.00445,1000
+L-Arginine hydrochloride,MAR09066,-0.1475,1000
+L-Asparagine-H2O,MAR09062,-0.0075,1000
+L-Aspartic acid,MAR09070,-0.00665,1000
+L-Cystine 2HCl,MAR09846,-0.03129,1000
+L-Glutamic Acid/Glutamate,MAR09071,-0.00735,1000
+L-Glutamine,MAR09063,-0.365,1000
+L-Histidine hydrochloride-H2O,MAR09038,-0.03148,1000
+L-Isoleucine,MAR09039,-0.05447,1000
+L-Leucine,MAR09040,-0.05905,1000
+L-Lysine hydrochloride,MAR09041,-0.09125,1000
+L-Methionine,MAR09042,-0.01724,1000
+L-Phenylalanine,MAR09043,-0.03548,1000
+L-Proline,MAR09068,-0.01725,1000
+L-Serine,MAR09069,-0.02625,1000
+L-Threonine,MAR09044,-0.05345,1000
+L-Tryptophan,MAR09045,-0.00902,1000
+L-Tyrosine disodium salt dihydrate,MAR09064,-0.05579,1000
+L-Valine,MAR09046,-0.05285,1000
+Biotin,MAR09109,-0.0000035,1000
+Choline chloride,MAR09277,-0.00898,1000
+D-Calcium pantothenate,MAR09145,-0.00224,1000
+Folic Acid,MAR09146,-0.00265,1000
+Nicotinamide,MAR09378,-0.00202,1000
+Pyridoxine hydrochloride,MAR09144,-0.002013,1000
+Riboflavin,MAR09143,-0.000219,1000
+Thiamine hydrochloride,MAR09159,-0.00217,1000
+myo-Inositol,MAR09361,-0.0126,1000
+D-Glucose (Dextrose),MAR09034,-3.151,1000
+Hypoxanthine Na,MAR09358,-0.00239,1000
+Linoleic Acid,MAR09369,-0.000042,1000
+Lipoic Acid,MAR09167,-0.0002,1000
+Putrescine 2HCl,MAR11426,-0.000081,1000
+Thymidine,MAR09423,-0.000365,1000
+Oxygen,MAR09048,-15,100
+Biocytin,MAR09110,-1,1000
+Aquacob (III) alamin,MAR09269,-0.01,1000
+Alpha-tocopherol,MAR09151,-0.01,1000
+Alpha-tocotrienol,MAR09152,-0.01,1000
+Beta-Carotene,MAR09276,-0.01,1000
+HDL,MAR09050,-0.01,1000
+LDL,MAR09051,-0.01,1000
+VLDL remnant,MAR09053,-0.01,1000
+Gamma-tocopherol,MAR09153,-0.01,1000
+Fe 2+ Iron,MAR09076,-0.01,1000
